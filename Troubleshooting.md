@@ -3,4 +3,4 @@
 ## 목록
 - [000 오류](000 오류)
 - [CSS Module 충돌 문제](CSS-Module-충돌)
-- [타입 매핑 구조 도입 과정에서 발생한 트러블 슈팅](url)
+- [타입 매핑 구조 도입 과정에서 발생한 트러블 슈팅](https://github.com/codeit-part3-4team/codeit-taskify.wiki.git)
