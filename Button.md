@@ -1,9 +1,8 @@
-
-<img width="1416" height="5942" alt="image" src="https://github.com/user-attachments/assets/7f04cbb6-4ba7-4ab8-933c-36c85d3510a3" />
-
 # Taskify 버튼 컴포넌트 가이드
 
 ## 1. LoginButton
+<img width="595" height="465" alt="image" src="https://github.com/user-attachments/assets/9aac5ca3-7796-455a-9a19-bdc9aa603b48" />
+
 **용도**: 로그인 및 회원가입 페이지에서 사용하는 메인 액션 버튼
 
 **Props**
@@ -27,6 +26,8 @@
 ---
 
 ## 2. ModalButton
+<img width="499" height="827" alt="image" src="https://github.com/user-attachments/assets/d9830c3a-9bfc-4753-82d6-77de0e7f7e77" />
+
 **용도**: 모달 하단의 확인/취소 버튼
 
 **Props**
@@ -50,6 +51,8 @@
 ---
 
 ## 3. TextButton
+<img width="413" height="517" alt="image" src="https://github.com/user-attachments/assets/dcb1df13-534f-4f98-96eb-e9a371453c1e" />
+
 **용도**: 텍스트만 있는 작은 액션 버튼 (삭제, 댓글 입력 등)
 
 **Props**
@@ -72,6 +75,8 @@
 ---
 
 ## 4. PaginationButton
+<img width="309" height="518" alt="image" src="https://github.com/user-attachments/assets/36a4f5e9-4cec-4246-9281-675857f04223" />
+
 **용도**: 목록 하단의 페이지 이동 버튼 (이전/다음)
 
 **Props**
@@ -102,6 +107,8 @@
 ---
 
 ## 5. ActionButton
+<img width="438" height="814" alt="image" src="https://github.com/user-attachments/assets/c65a8c86-2cc7-4b7e-9063-4b83ab415d88" />
+
 **용도**: 할 일 카드의 수락/거절 버튼
 
 **Props**
@@ -130,6 +137,8 @@
 ---
 
 ## 6. AddColumnButton
+<img width="591" height="420" alt="image" src="https://github.com/user-attachments/assets/354b1978-8ab8-4e60-8e91-8e96d3bc476a" />
+
 **용도**: 대시보드에 새로운 칼럼을 추가하는 버튼
 
 **Props**
@@ -151,6 +160,8 @@
 ---
 
 ## 7. AddTodoButton
+<img width="578" height="326" alt="image" src="https://github.com/user-attachments/assets/e72dc4c9-cae9-4f5b-8421-e855f03b754e" />
+
 **용도**: 칼럼 내에 새로운 할 일을 추가하는 버튼
 
 **Props**
@@ -172,6 +183,8 @@
 ---
 
 ## 8. DashboardButton
+<img width="428" height="862" alt="image" src="https://github.com/user-attachments/assets/999a1760-f11a-4df6-98bd-ea93cb238d98" />
+
 **용도**: 사이드바의 대시보드 목록 버튼
 
 **Props**
@@ -195,6 +208,8 @@
 ---
 
 ## 9. AddDashboardButton
+<img width="395" height="432" alt="image" src="https://github.com/user-attachments/assets/7bb3a5c5-5e9d-4a5a-93d9-e10e4ccc9bd8" />
+
 **용도**: 새로운 대시보드를 추가하는 버튼
 
 **Props**
@@ -216,6 +231,8 @@
 ---
 
 ## 10. DeleteDashboardButton
+<img width="406" height="404" alt="image" src="https://github.com/user-attachments/assets/ab3a77bf-0b33-44e2-85ef-f055dc38e63f" />
+
 **용도**: 대시보드를 삭제하는 버튼
 
 **Props**
