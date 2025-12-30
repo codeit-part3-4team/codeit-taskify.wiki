@@ -1,5 +1,5 @@
 
-- 관련 PR: [#26](https://github.com/codeit-part3-4team/codeit-taskify/pull/11#issue-3763438317)
+- 관련 PR: [#26](https://github.com/codeit-part3-4team/codeit-taskify/pull/26)
 
 
 ## App Router를 사용하는데,,,
