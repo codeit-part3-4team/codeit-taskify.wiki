@@ -1,3 +1,7 @@
+
+- 관련 PR: [#26](https://github.com/codeit-part3-4team/codeit-taskify/pull/11#issue-3763438317)
+
+
 ## App Router를 사용하는데,,,
 
 우리는 App Router 기반의 Next.js 프로젝트를 진행하고 있다. App Router의 가장 큰 장점은 서버 컴포넌트를 기본으로 사용하면서, 데이터 패칭과 렌더링을 서버에서 처리할 수 있다는 점이다. 그래서 이 구조를 제대로 활용하기 위해 가능한 한 서버 컴포넌트를 유지하고, `'use client'` 사용은 최소화하는 것을 목표로 삼았다.
