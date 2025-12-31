@@ -6,3 +6,4 @@
 - [Header](Header)
 - [gnb](gnb)
 - [side-menu](side-menu)
+- [modal](modal)
