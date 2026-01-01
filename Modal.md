@@ -148,8 +148,8 @@
 ## [필독]모달 사용 방법(Router방식)
 - 모달은 상태(`isOpen`)로 제어하지 않고, **라우팅 이동**으로 실행된다.
 
-공식문서: [링크]
-트러블슈팅글: [링크]
+- 공식문서: [[링크]](https://nextjs.org/docs/app/api-reference/file-conventions/parallel-routes)
+- 트러블슈팅글: [[링크]](https://github.com/codeit-part3-4team/codeit-taskify/wiki/isOpen-%EC%97%86%EC%9D%B4-%EB%AA%A8%EB%8B%AC%EC%9D%84-%EA%B5%AC%ED%98%84-App-Router%EC%99%80-Parallel-Routes-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 
 ### 예시 1
 
