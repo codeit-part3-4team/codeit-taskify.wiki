@@ -153,7 +153,7 @@
 
 ### 예시 1
 
-<img width="819" height="696" alt="image" src="https://github.com/user-attachments/assets/74e4cb0b-26d7-4049-ade3-be7a842a4510" />
+<img width="977" height="678" alt="image" src="https://github.com/user-attachments/assets/7b6906eb-1b94-4bc8-8cab-3b2adc612ae3" />
 
 <br>
 
@@ -176,7 +176,7 @@ app/@modal/(.)dashboard/create/page.tsx
 
 1. 브랜치를 `dev`로 이동
 2. npm run dev 실행
-3. localhost:/dashbord로 이동
+3. localhost:/root/mydashboard로 이동
 4. '대시보드 생성 모달 열기' 클릭
 5. localhost:/dashboard/create로 url이 바뀌면서 모달창 열림.
 
@@ -185,34 +185,34 @@ app/@modal/(.)dashboard/create/page.tsx
 
 ### 예시 2
 
-<img width="821" height="627" alt="image" src="https://github.com/user-attachments/assets/3ca1d2a7-95b7-43d8-8ba1-2177a1c9d717" />
+<img width="961" height="705" alt="image" src="https://github.com/user-attachments/assets/bf1e9b14-2c3e-41eb-afa8-e01eaeab7d85" />
 
 
 <br>
 
 ```tsx
-<Link href={`/cards/${card.id}`}>카드 상세 모달 열기</Link>
+<Link href={`/card/${card.id}`}>카드 상세 모달 열기</Link>
 ```
-현재 페이지가 /dashboard/[dashboardId]일 때 위 링크를 클릭하면 URL이 /cards/[cardsId]로 변경됩니다.
+현재 페이지가 /dashboard/[dashboardId]일 때 위 링크를 클릭하면 URL이 /cards/[cardId]로 변경됩니다.
 **url경로는 `@modal`에서 수정가능합니다.**
 
 현재 테스트 모달 UI는 다음 경로에서 렌더링됩니다.
 
 ```tsx
-app/@modal/(.)cards/[cardId]/page.tsx
+app/@modal/(.)card/[cardId]/page.tsx
 ```
 
-`(.)cards`는 현재 `/cards` 페이지를 유지한 채, `@modal` 슬롯에 `[cardId]` 모달을 렌더링하도록 가로채는 역할을 합니다.
+`(.)card`는 현재 `/card` 페이지를 유지한 채, `@modal` 슬롯에 `[cardId]` 모달을 렌더링하도록 가로채는 역할을 합니다.
 
-그 결과, 배경은 대시보드 상세 페이지 그대로 유지(대시보드 상세페이지에서 모달을 열었기 때문에)되고 카드 상세 모달이 위에 띄워지며 이때 url은 현재 테스트 폴더구조인 cards/[cardId]로 바뀝니다.
+그 결과, 배경은 대시보드 상세 페이지 그대로 유지(대시보드 상세페이지에서 모달을 열었기 때문에)되고 카드 상세 모달이 위에 띄워지며 이때 url은 현재 @modal 안 폴더구조인 card/[cardId]로 바뀝니다.
 
 ### dev브랜치에서 Test
 
 1. 브랜치를 `dev`로 이동
 2. npm run dev 실행
-3. localhost:/dashboard/17226로 이동
+3. localhost:/root/dashboard/17226로 이동
 4. '카드 테스트', '카드 테스트-2' 클릭
-5. localhost:/cards/[cardId]로 url이 바뀌면서 모달창 열림.
+5. localhost:/card/[cardId]로 url이 바뀌면서 모달창 열림.
 
 
 
