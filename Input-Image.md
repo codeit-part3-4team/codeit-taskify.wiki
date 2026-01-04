@@ -22,8 +22,6 @@
 
 ### 사용법
 
-<img width="274" height="135" alt="스크린샷 2026-01-04 오후 3 24 25" src="https://github.com/user-attachments/assets/c9d3a92e-ab35-418b-95ca-9f2eb5f6eecc" />
-
 
 ```tsx
 import ImageInputDefault from '@/components/Input/domains/todo/ImageInput/ImageInputDefault';
@@ -41,6 +39,9 @@ import ImageInputHover from '@/components/Input/domains/todo/ImageInput/ImageInp
 ```
 
 ### 예시
+
+<img width="278" height="139" alt="스크린샷 2026-01-04 오후 3 25 08" src="https://github.com/user-attachments/assets/70036d6c-8ed6-4b59-9eb5-e1e85a42cfa6" />
+
 
 ```tsx
 export default function Example() {
