@@ -5,3 +5,4 @@
 - [타입 매핑 구조 도입 과정에서 발생한 트러블 슈팅](타입-매핑-구조-도입-과정에서-발생한-트러블-슈팅)
 - [isOpen 없이 모달을 구현 App Router와 Parallel Routes 적용기](isOpen-없이-모달을-구현-App-Router와-Parallel-Routes-적용기)
 - [모달 경로로 이동한 url을 새로고침시 404에러발생](https://github.com/codeit-part3-4team/codeit-taskify/wiki/%EB%AA%A8%EB%8B%AC-%EA%B2%BD%EB%A1%9C%EB%A1%9C-%EC%9D%B4%EB%8F%99%ED%95%9C-url%EC%9D%84-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8%EC%8B%9C-404%EC%97%90%EB%9F%AC%EB%B0%9C%EC%83%9D)
+- [LCP Image 경고](LCP-Image-경고)
