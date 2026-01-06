@@ -172,7 +172,8 @@ const validateEmail = () => {
 ---
 
 ## 3. DateInput (마감일 입력용)
-<img width="580" height="292" alt="image" src="https://github.com/user-attachments/assets/6e717eb2-d58b-4f0c-8282-e636fb0789de" />
+<img width="406" height="369" alt="image" src="https://github.com/user-attachments/assets/fe1516db-e85e-486d-9961-8402e86adc30" />
+
 
 
 ### 용도
