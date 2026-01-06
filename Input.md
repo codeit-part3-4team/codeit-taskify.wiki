@@ -178,39 +178,20 @@ const validateEmail = () => {
 ### 용도
 할 일 카드의 마감일을 선택하는 컴포넌트
 
-### Props
+### Props 테이블 (수정)
 
 | Prop | Type | 필수 | 기본값 | 설명 |
 |------|------|------|--------|------|
-| `label` | `string` | ✅ | - | Input 상단 라벨 텍스트 |
-| `value` | `string` | ❌ | - | 날짜 값 (YYYY-MM-DD) |
-| `onChange` | `function` | ❌ | - | 값 변경 핸들러 |
-| 기타 | `InputHTMLAttributes` | ❌ | - | HTML input 속성 지원 (type 제외) |
+| label | string | ✅ | - | Input 상단 라벨 텍스트 |
+| **includeTime** | **boolean** | ❌ | **false** | **시간 포함 여부 (true: 날짜+시간, false: 날짜만)** |
+| value | string | ❌ | - | 날짜 값 (YYYY-MM-DD 또는 **YYYY-MM-DD HH:MM**) |
+| onChange | function | ❌ | - | 값 변경 핸들러 **(e, formattedValue?) => void** |
+| 기타 | InputHTMLAttributes | ❌ | - | HTML input 속성 지원 (type 제외) |
 
-### 디자인 스펙
-
-**크기**
-- width: 100%
-- height: 50px
-
-**라벨**
-- 폰트: Pretendard Medium 18px, line-height 26px
-- 라벨 ↔ Input 간격: 10px
-
-**Input 필드**
-- border-radius: 8px
-- padding: 15px 16px 15px 46px (캘린더 아이콘 공간)
-
-**캘린더 아이콘**
-- 크기: 20×20px
-- 위치: 좌측 16px
-- 값 유무에 따라 색상 자동 변경
-- 아이콘 ↔ 날짜 간격: 10px
-
-### 사용 예시
+### 사용 예시 (수정)
 
 ```tsx
-// 기본 사용
+// 날짜만 입력
 <DateInput
   label="마감일"
   placeholder="날짜를 입력해 주세요"
@@ -218,24 +199,28 @@ const validateEmail = () => {
   onChange={(e) => setDueDate(e.target.value)}
 />
 
-// 할 일 카드에서 사용
-const [dueDate, setDueDate] = useState('');
-
+// 날짜 + 시간 입력 (API 형식 자동 변환)
 <DateInput
   label="마감일"
+  includeTime
   value={dueDate}
-  onChange={(e) => setDueDate(e.target.value)}
+  onChange={(e, formattedValue) => setDueDate(formattedValue || e.target.value)}
 />
 
-// 날짜 형식: YYYY-MM-DD
-console.log(dueDate); // "2025-12-31"
+// 날짜 형식
+console.log(dueDate); // "2025-12-31" (날짜만)
+console.log(dueDate); // "2025-12-31 14:30" (날짜+시간, API 형식)
 ```
 
-### 주요 특징
-- ✅ 캘린더 아이콘 자동 표시
-- ✅ 값 유무에 따라 아이콘 색상 자동 변경
-- ✅ 브라우저 기본 날짜 선택기 사용
-- ✅ forwardRef 지원
+
+### 주요 특징 (수정)
+
+✅ 캘린더 아이콘 자동 표시  
+✅ 값 유무에 따라 아이콘 색상 자동 변경  
+✅ 브라우저 기본 날짜 선택기 사용  
+✅ **`includeTime` 옵션으로 시간 입력 지원**  
+✅ **API 형식 (YYYY-MM-DD HH:MM) 자동 변환**  
+✅ forwardRef 지원
 
 ---
 
