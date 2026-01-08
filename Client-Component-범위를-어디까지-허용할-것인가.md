@@ -56,4 +56,4 @@ App Router 기반 구조를 선택한 이후,
 
 - Client Component에는 반드시 명확한 “이유”가 있도록 기준 합의
 - 공통 컴포넌트 설계 시 Server/Client 역할을 명시
-- 이후 라이브러리 선택(dnd-kit, framer-motion) 시에도
+- 이후 라이브러리 선택(dnd-kit, framer-motion) 시에도 "Client 범위를 최소화할 수 있는가"를 주요 판단 기준으로 사용
